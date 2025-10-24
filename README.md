@@ -1,10 +1,10 @@
 # Clear Prefix Plugin
 
-A shell plugin that toggles `clear && ` prefix with a single keystroke (Alt+E).
+A shell plugin that toggles `clear && ` prefix with a single keystroke (<kbd>Alt</kbd>+<kbd>E</kbd>).
 
 ## Features
 
-- Toggle `clear && ` prefix with **Alt+E**
+- Toggle `clear && ` prefix with <kbd>Alt</kbd>+<kbd>E</kbd>
 - Visual feedback when toggling
 - Works with Zsh and Bash
 - Easy installation and uninstallation
@@ -45,8 +45,8 @@ source ~/.clear-prefix/clear-prefix.plugin.bash
 ## Usage
 
 1. Type any command in your terminal
-2. Press **Alt+E** to add `clear && ` prefix
-3. Press **Alt+E** again to remove the prefix
+2. Press <kbd>Alt</kbd>+<kbd>E</kbd> to add `clear && ` prefix
+3. Press <kbd>Alt</kbd>+<kbd>E</kbd> again to remove the prefix
 4. Press Enter to execute
 
 ### Example
@@ -57,10 +57,10 @@ $ ls -la          # Type your command
 $ clear && ls -la # Prefix added, press Enter to clear screen and list files
 ```
 
-## Why use this instead of Ctrl+L?
+## Why use this instead of <kbd>Ctrl</kbd>+<kbd>L</kbd>?
 
-- Ctrl+L only clears the visible area in most terminals
-- This plugin executes clear && which truly clears terminal history in supported terminals
+- <kbd>Ctrl</kbd>+<kbd>L</kbd> only clears the visible area in most terminals
+- This plugin executes `clear && ` which truly clears terminal history in supported terminals
 - Command output remains in history for later reference (unlike ` | less`)
 
 ## Compatibility Note
